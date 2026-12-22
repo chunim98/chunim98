@@ -1,7 +1,3 @@
-# Jeonguk Shin
-
-iOS Developer · [Email](mailto:jjingeo1230@gmail.com)
-
 ## Experience
 
 - Limefriends · iOS Developer (2025.11 – 2026.07)
